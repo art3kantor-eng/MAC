@@ -1,0 +1,45 @@
+/* Z3 - warstwa najwyższa */
+.z3 {
+  position: absolute;
+  z-index: 3;
+  opacity: 1;
+  pointer-events: auto;
+  color: #fff;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+/* Winieta / logo */
+.logo {
+  position: absolute;
+  top: 20px;
+  right: 20px;           /* zmieniono z left na right, bardziej typowo */
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  opacity: 0.3;          /* 30% */
+  border: 1px solid #0f0; /* cieniutka zielona obwódka */
+  padding: 5px 10px;
+  border-radius: 5px;
+  z-index: 4;             /* zawsze nad innymi elementami */
+}
+
+/* Treść w sekcjach */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 800px;
+  text-align: center;
+  color: #fff;
+  background-color: rgba(0,0,0,0.3); /* półprzezroczyste tło dla lepszej czytelności */
+  padding: 20px;
+  border-radius: 5px;
+  z-index: 4;             /* nad Z2 overlay */
+}
+
+/* Fade-in dla Z3 */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
